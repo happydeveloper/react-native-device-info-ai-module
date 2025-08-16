@@ -1,0 +1,44 @@
+# Development files
+.git/
+.gitignore
+.cursorrules
+.eslintrc.js
+.prettierrc
+jest.config.js
+metro.config.js
+babel.config.js
+tsconfig.json
+
+# Build outputs
+__tests__/
+*.log
+*.tsbuildinfo
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# React Native specific
+android/
+ios/Pods/
+ios/*.xcworkspace/
+ios/*.xcodeproj/
+ios/build/
+ios/DerivedData/
+
+# Demo app files
+App.tsx
+app.json
+index.js
+Gemfile

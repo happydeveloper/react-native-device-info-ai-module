@@ -11,6 +11,15 @@
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		E66579222E503BCD00FB6550 /* DeviceInfoModuleBridge.m in Sources */ = {isa = PBXBuildFile; fileRef = E665791E2E503BCD00FB6550 /* DeviceInfoModuleBridge.m */; };
+		E66579232E503BCD00FB6550 /* TestModuleBridge.m in Sources */ = {isa = PBXBuildFile; fileRef = E665791F2E503BCD00FB6550 /* TestModuleBridge.m */; };
+		E66579242E503BCD00FB6550 /* TestModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = E66579202E503BCD00FB6550 /* TestModule.swift */; };
+		E66579252E503BCD00FB6550 /* DeviceInfoModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = E66579212E503BCD00FB6550 /* DeviceInfoModule.swift */; };
+		E66579282E5050FE00FB6550 /* AIModuleBridge.m in Sources */ = {isa = PBXBuildFile; fileRef = E66579272E5050FE00FB6550 /* AIModuleBridge.m */; };
+		E66579292E5050FE00FB6550 /* AIModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = E66579262E5050FE00FB6550 /* AIModule.swift */; };
+		E665792C2E50581900FB6550 /* SecureStorageModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = E665792A2E50581900FB6550 /* SecureStorageModule.swift */; };
+		E665792D2E50581900FB6550 /* SecureStorageModuleBridge.m in Sources */ = {isa = PBXBuildFile; fileRef = E665792B2E50581900FB6550 /* SecureStorageModuleBridge.m */; };
+		F5D8E0BCE4AE5F707B46313A /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -23,6 +32,15 @@
 		5DCACB8F33CDC322A6C60F78 /* libPods-RNNativeModDemo.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-RNNativeModDemo.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = RNNativeModDemo/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = RNNativeModDemo/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		E665791B2E50340A00FB6550 /* RNNativeModDemo-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "RNNativeModDemo-Bridging-Header.h"; sourceTree = "<group>"; };
+		E665791E2E503BCD00FB6550 /* DeviceInfoModuleBridge.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = DeviceInfoModuleBridge.m; path = RNNativeModDemo/DeviceInfoModuleBridge.m; sourceTree = "<group>"; };
+		E665791F2E503BCD00FB6550 /* TestModuleBridge.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = TestModuleBridge.m; path = RNNativeModDemo/TestModuleBridge.m; sourceTree = "<group>"; };
+		E66579202E503BCD00FB6550 /* TestModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TestModule.swift; path = RNNativeModDemo/TestModule.swift; sourceTree = "<group>"; };
+		E66579212E503BCD00FB6550 /* DeviceInfoModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DeviceInfoModule.swift; path = RNNativeModDemo/DeviceInfoModule.swift; sourceTree = "<group>"; };
+		E66579262E5050FE00FB6550 /* AIModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIModule.swift; sourceTree = "<group>"; };
+		E66579272E5050FE00FB6550 /* AIModuleBridge.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AIModuleBridge.m; sourceTree = "<group>"; };
+		E665792A2E50581900FB6550 /* SecureStorageModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecureStorageModule.swift; sourceTree = "<group>"; };
+		E665792B2E50581900FB6550 /* SecureStorageModuleBridge.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SecureStorageModuleBridge.m; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
@@ -46,6 +64,7 @@
 				13B07FB61A68108700A75B9A /* Info.plist */,
 				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
 				13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */,
+				E665791B2E50340A00FB6550 /* RNNativeModDemo-Bridging-Header.h */,
 			);
 			name = RNNativeModDemo;
 			sourceTree = "<group>";
@@ -69,6 +88,14 @@
 		83CBB9F61A601CBA00E9B192 = {
 			isa = PBXGroup;
 			children = (
+				E665792A2E50581900FB6550 /* SecureStorageModule.swift */,
+				E665792B2E50581900FB6550 /* SecureStorageModuleBridge.m */,
+				E66579262E5050FE00FB6550 /* AIModule.swift */,
+				E66579272E5050FE00FB6550 /* AIModuleBridge.m */,
+				E66579212E503BCD00FB6550 /* DeviceInfoModule.swift */,
+				E665791E2E503BCD00FB6550 /* DeviceInfoModuleBridge.m */,
+				E66579202E503BCD00FB6550 /* TestModule.swift */,
+				E665791F2E503BCD00FB6550 /* TestModuleBridge.m */,
 				13B07FAE1A68108700A75B9A /* RNNativeModDemo */,
 				832341AE1AAA6A7D00B99B32 /* Libraries */,
 				83CBBA001A601CBA00E9B192 /* Products */,
@@ -130,7 +157,7 @@
 				LastUpgradeCheck = 1210;
 				TargetAttributes = {
 					13B07F861A680F5B00A75B9A = {
-						LastSwiftMigration = 1120;
+						LastSwiftMigration = 1640;
 					};
 				};
 			};
@@ -159,6 +186,7 @@
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				F5D8E0BCE4AE5F707B46313A /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -189,9 +217,13 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-RNNativeModDemo/Pods-RNNativeModDemo-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
+			inputPaths = (
+			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-RNNativeModDemo/Pods-RNNativeModDemo-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -228,9 +260,13 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-RNNativeModDemo/Pods-RNNativeModDemo-resources-${CONFIGURATION}-input-files.xcfilelist",
 			);
+			inputPaths = (
+			);
 			name = "[CP] Copy Pods Resources";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-RNNativeModDemo/Pods-RNNativeModDemo-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -244,6 +280,14 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E66579222E503BCD00FB6550 /* DeviceInfoModuleBridge.m in Sources */,
+				E66579232E503BCD00FB6550 /* TestModuleBridge.m in Sources */,
+				E66579242E503BCD00FB6550 /* TestModule.swift in Sources */,
+				E665792C2E50581900FB6550 /* SecureStorageModule.swift in Sources */,
+				E665792D2E50581900FB6550 /* SecureStorageModuleBridge.m in Sources */,
+				E66579282E5050FE00FB6550 /* AIModuleBridge.m in Sources */,
+				E66579292E5050FE00FB6550 /* AIModule.swift in Sources */,
+				E66579252E503BCD00FB6550 /* DeviceInfoModule.swift in Sources */,
 				761780ED2CA45674006654EE /* AppDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -258,6 +302,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ZUPMN34F88;
 				ENABLE_BITCODE = NO;
 				INFOPLIST_FILE = RNNativeModDemo/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
@@ -273,6 +318,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
 				PRODUCT_NAME = RNNativeModDemo;
+				SWIFT_OBJC_BRIDGING_HEADER = "RNNativeModDemo-Bridging-Header.h";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
 				VERSIONING_SYSTEM = "apple-generic";
@@ -286,6 +332,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ZUPMN34F88;
 				INFOPLIST_FILE = RNNativeModDemo/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -300,6 +347,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
 				PRODUCT_NAME = RNNativeModDemo;
+				SWIFT_OBJC_BRIDGING_HEADER = "RNNativeModDemo-Bridging-Header.h";
 				SWIFT_VERSION = 5.0;
 				VERSIONING_SYSTEM = "apple-generic";
 			};
@@ -374,7 +422,10 @@
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
 				);
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				USE_HERMES = true;
 			};
 			name = Debug;
 		};
@@ -439,7 +490,9 @@
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
 				);
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
+				USE_HERMES = true;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;

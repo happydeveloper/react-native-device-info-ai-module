@@ -2,6 +2,38 @@
 #
 .DS_Store
 
+# 보안 관련 파일들
+.env
+.env.local
+.env.development
+.env.production
+.env.staging
+config/openai.js
+config/secrets.js
+secrets.json
+*.key
+*.pem
+*.p12
+*.pfx
+
+# iOS 보안 파일들
+ios/**/GoogleService-Info.plist
+ios/**/Info.plist.bak
+ios/**/embedded.mobileprovision
+ios/**/*.mobileprovision
+ios/**/*.p12
+ios/**/*.pem
+ios/**/*.cer
+ios/**/*.der
+
+# Android 보안 파일들
+android/**/google-services.json
+android/**/keystore.properties
+android/**/*.keystore
+android/**/*.jks
+android/**/*.p12
+android/**/*.pem
+
 # Xcode
 #
 build/

@@ -1,0 +1,111 @@
+# Cursor Rules for RNNativeModDemo
+# iOS and React Native Development Guidelines
+
+## Code Style and Formatting
+
+- Use consistent indentation (2 spaces for JavaScript/TypeScript, 4 spaces for Swift)
+- Prefer single quotes for strings in JavaScript/TypeScript
+- Use double quotes for strings in Swift
+- Always add semicolons at the end of statements in JavaScript/TypeScript
+- Use trailing commas in multi-line objects and arrays
+- Prefer const over let, use let only when reassignment is needed
+- Use arrow functions for simple functions and callbacks
+
+## React Native Specific Rules
+
+- Use functional components with hooks instead of class components
+- Prefer useState and useEffect over complex state management for simple cases
+- Use TypeScript interfaces for component props
+- Export components as default exports
+- Use meaningful component and variable names
+- Avoid inline styles, prefer StyleSheet.create
+- Use proper error boundaries and error handling
+
+## iOS Native Module Rules
+
+- Follow Swift naming conventions (camelCase for variables, PascalCase for types)
+- Use @objc annotation for methods exposed to React Native
+- Implement proper error handling with NSError
+- Use weak references in closures to avoid retain cycles
+- Prefer structs over classes for simple data models
+- Use guard statements for early returns
+- Implement proper memory management for iOS resources
+
+## File Organization
+
+- Keep related files in the same directory
+- Use descriptive file names that reflect their purpose
+- Group imports: React/React Native, third-party libraries, local imports
+- Separate business logic from UI components
+- Use index files for clean exports
+
+## Performance Guidelines
+
+- Avoid unnecessary re-renders in React components
+- Use React.memo for expensive components
+- Implement proper list virtualization for long lists
+- Use useCallback and useMemo for expensive computations
+- Minimize bridge calls between React Native and native code
+- Cache native module results when appropriate
+
+## Error Handling
+
+- Always handle errors in async operations
+- Provide meaningful error messages
+- Use try-catch blocks for native module calls
+- Implement proper fallbacks for failed operations
+- Log errors for debugging purposes
+
+## Testing Guidelines
+
+- Write unit tests for utility functions
+- Test native module bridges thoroughly
+- Mock native modules in React Native tests
+- Use descriptive test names
+- Test error scenarios and edge cases
+
+## Documentation
+
+- Write clear JSDoc comments for complex functions
+- Document native module interfaces
+- Keep README updated with setup instructions
+- Document any platform-specific behavior
+- Include code examples for complex APIs
+
+## Git and Version Control
+
+- Use conventional commit messages
+- Keep commits focused and atomic
+- Use descriptive branch names
+- Review code before merging
+- Keep .gitignore updated
+
+## Development Workflow
+
+- Test on both iOS simulator and device
+- Verify native module integration after changes
+- Use Metro bundler cache clearing when needed
+- Clean build after major dependency changes
+- Test on different iOS versions when possible
+
+## Security Considerations
+
+- Never commit API keys or sensitive data
+- Validate all user inputs
+- Use proper authentication for network requests
+- Follow iOS security best practices
+- Implement proper data encryption when needed
+
+## Accessibility
+
+- Add accessibility labels to UI components
+- Support VoiceOver and other assistive technologies
+- Use semantic markup for better screen reader support
+- Test with accessibility tools
+
+## Internationalization
+
+- Use proper localization for user-facing text
+- Support RTL languages when applicable
+- Use number and date formatting appropriate for locale
+- Test with different language settings
